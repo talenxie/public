@@ -6,7 +6,7 @@
   <title>好佳学长 · Haojia Studio — 小游戏与数字产品</title>
   <meta name="description" content="好佳学长（Haojia Studio）专注打造多样化小游戏、微信小程序与实用网页服务。" />
   <link rel="icon" type="image/png" href="./assets/logo.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=18" />
+  <link rel="stylesheet" href="./assets/style.css?v=19" />
 </head>
 <body>
   <header class="site-header">
@@ -19,7 +19,8 @@
         </span>
       </a>
       <nav class="nav-links">
-        <a href="#projects">产品列表</a>
+        <a href="#games">小游戏</a>
+        <a href="#wechat">小程序 &amp; 公众号</a>
         <a href="#contact">联系我们</a>
       </nav>
     </div>
@@ -27,7 +28,7 @@
 
   <main>
     <!-- 首屏展示 -->
-    <section class="hero">
+    <section class="hero" style="padding: 64px 0 52px;">
       <div class="container">
         <span class="pill">独立开发 · 创意与效率</span>
         <h1>用轻盈的设计，<br />做有趣又好用的数字产品</h1>
@@ -35,110 +36,115 @@
           这里是「好佳学长（Haojia Studio）」，致力于打造多样化的小游戏与微信小程序服务，提供轻盈顺手的数字体验。
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">浏览产品列表</a>
-          <a href="#contact" class="btn btn-ghost">商务 / 反馈联系</a>
+          <a href="#games" class="btn btn-primary">浏览小游戏作品</a>
+          <a href="#wechat" class="btn btn-ghost">小程序 &amp; 公众号</a>
         </div>
       </div>
     </section>
 
-    <!-- 产品列表（两栏模块概览） -->
-    <section id="projects" class="section section-alt">
+    <!-- 模块 1：小游戏（重点扩展区，网格直出展示） -->
+    <section id="games" class="section section-alt">
       <div class="container">
-        <h2 class="section-title">产品列表</h2>
-        <p class="section-sub">围绕趣味互动小游戏与微信生态服务两大方向，持续打磨轻量好用的数字产品。</p>
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="category-icon icon-game" aria-hidden="true">🎮</span>
+            <div>
+              <h2 class="section-title">小游戏作品</h2>
+              <p class="section-sub">涵盖多元题材与玩法的轻量级游戏，打开即可轻松开玩，后续将持续上新。</p>
+            </div>
+          </div>
+          <span class="section-badge">共 2 款 · 持续更新</span>
+        </div>
 
-        <div class="category-grid">
-          <!-- 模块 1：小游戏 -->
-          <article class="category-card">
-            <div class="category-card-head">
-              <span class="category-icon icon-game" aria-hidden="true">🎮</span>
-              <div>
-                <h3>小游戏</h3>
+        <div class="game-grid">
+          <a href="./tank/index.html" class="game-card">
+            <div class="game-thumb">
+              <span class="mini-thumb-badge is-right">即将上线</span>
+              <img src="./tank/promo.jpg?v=19" alt="坦克联机大战宣传图" />
+            </div>
+            <div class="game-body">
+              <div class="game-title-row">
+                <h3>《坦克联机大战》</h3>
+                <span class="arrow">查看详情 →</span>
+              </div>
+              <p class="game-desc">
+                经典街机坦克对战复刻，70 关多变地形地图，支持单人闯关与双人实时协同联机、局内快捷战术信号配合。
+              </p>
+              <div class="game-tags">
+                <span>街机对战</span>
+                <span>双人联机</span>
+                <span>70 关地图</span>
               </div>
             </div>
-            <p class="category-summary">
-              涵盖多元题材与玩法的轻量级游戏作品，注重剧情体验、交互手感与碎片时间的趣味性，打开即可轻松开玩。
-            </p>
-            <div class="category-meta mini-carousel" data-carousel>
-              <div class="mini-carousel-head">
-                <span class="mini-carousel-label">作品列表</span>
-                <div class="mini-carousel-controls">
-                  <button type="button" class="mini-btn" data-dir="-1" aria-label="上一个作品">‹</button>
-                  <button type="button" class="mini-btn" data-dir="1" aria-label="下一个作品">›</button>
+          </a>
+
+          <a href="./loveStory/index.html" class="game-card">
+            <div class="game-thumb">
+              <span class="mini-thumb-badge is-right">即将上线</span>
+              <img src="./loveStory/promo.jpg?v=19" alt="总裁恋爱日常宣传图" />
+            </div>
+            <div class="game-body">
+              <div class="game-title-row">
+                <h3>《总裁恋爱日常》</h3>
+                <span class="arrow">查看详情 →</span>
+              </div>
+              <p class="game-desc">
+                融合经典三消闯关与都市职场恋爱互动，20 幕有声剧情演出与礼物好感养成，解锁多重结局分支。
+              </p>
+              <div class="game-tags">
+                <span>三消闯关</span>
+                <span>20 幕有声剧情</span>
+                <span>TapTap 已公开</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 2：微信小程序 & 公众号（精简固定区，最多约 4 项） -->
+    <section id="wechat" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="category-icon icon-wechat" aria-hidden="true">💬</span>
+            <div>
+              <h2 class="section-title">微信小程序 &amp; 公众号</h2>
+              <p class="section-sub">依托微信生态提供免安装、触手可及的轻量工具与数字服务。</p>
+            </div>
+          </div>
+          <span class="section-badge">轻量服务 · 扫码即用</span>
+        </div>
+
+        <div class="wechat-grid">
+          <a href="./heikeji-tools/index.html" class="wechat-card">
+            <div class="wechat-card-head">
+              <img src="./heikeji-tools/icon.png?v=19" alt="好佳学长的黑科技工具图标" class="wechat-icon" />
+              <div class="wechat-card-title">
+                <h3>《好佳学长的黑科技工具》</h3>
+                <div class="wechat-badges">
+                  <span class="wechat-badge is-type">微信小程序</span>
+                  <span class="wechat-badge is-status">即将上线</span>
                 </div>
               </div>
-              <div class="mini-carousel-track">
-                <a href="./loveStory/index.html" class="mini-slide">
-                  <div class="mini-slide-thumb">
-                    <span class="mini-thumb-badge is-right">即将上线</span>
-                    <img src="./loveStory/promo.jpg?v=18" alt="总裁恋爱日常宣传图" />
-                  </div>
-                  <div class="mini-slide-body">
-                    <div class="mini-slide-title">
-                      <strong>《总裁恋爱日常》</strong>
-                      <span class="arrow">宣传页 →</span>
-                    </div>
-                    <p>三消闯关邂逅职场心动，20幕有声剧情多结局</p>
-                  </div>
-                </a>
-                <a href="./tank/index.html" class="mini-slide">
-                  <div class="mini-slide-thumb">
-                    <span class="mini-thumb-badge is-right">即将上线</span>
-                    <img src="./tank/promo.jpg?v=18" alt="坦克联机大战宣传图" />
-                  </div>
-                  <div class="mini-slide-body">
-                    <div class="mini-slide-title">
-                      <strong>《坦克联机大战》</strong>
-                      <span class="arrow">宣传页 →</span>
-                    </div>
-                    <p>经典街机坦克对战，70关地图支持双人联机协同</p>
-                  </div>
-                </a>
-              </div>
-              <div class="mini-carousel-dots" aria-hidden="true">
-                <span class="dot is-active"></span>
-                <span class="dot"></span>
-              </div>
             </div>
-          </article>
-
-          <!-- 模块 3：微信小程序 & 公众号 -->
-          <article class="category-card">
-            <div class="category-card-head">
-              <span class="category-icon icon-wechat" aria-hidden="true">💬</span>
-              <div>
-                <h3>微信小程序 &amp; 公众号</h3>
-              </div>
-            </div>
-            <p class="category-summary">
-              依托微信生态提供免安装、触手可及的轻量服务与内容交互体验，持续探索生活辅助、信息查询与线上数字服务。
+            <p class="wechat-desc">
+              轻量本地工具箱，支持常用编码转换、计算与实用辅助功能，所有处理均在本地完成，不上传用户数据。
             </p>
-            <div class="category-meta mini-carousel" data-carousel>
-              <div class="mini-carousel-track">
-                <a href="./heikeji-tools/index.html" class="mini-slide">
-                  <div class="mini-slide-thumb mini-thumb-app">
-                    <span class="mini-thumb-badge is-left">微信小程序</span>
-                    <span class="mini-thumb-badge is-right">即将上线</span>
-                    <img src="./heikeji-tools/icon.png?v=14" alt="好佳学长的黑科技工具图标" class="mini-app-icon" />
-                    <img src="./heikeji-tools/qrcode.jpg?v=14" alt="好佳学长的黑科技工具小程序码" class="mini-app-qr" />
-                  </div>
-                  <div class="mini-slide-body">
-                    <div class="mini-slide-title">
-                      <strong>《好佳学长的黑科技工具》</strong>
-                      <span class="arrow">宣传页 →</span>
-                    </div>
-                    <p>轻量本地工具箱，编码计算不上传数据</p>
-                  </div>
-                </a>
+            <div class="wechat-card-foot">
+              <div class="wechat-qr-mini">
+                <img src="./heikeji-tools/qrcode.jpg?v=19" alt="好佳学长的黑科技工具小程序码" />
+                <span>微信扫码体验</span>
               </div>
+              <span class="arrow">宣传页 →</span>
             </div>
-          </article>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- 联系方式 -->
-    <section id="contact" class="section">
+    <section id="contact" class="section section-alt">
       <div class="container contact-box">
         <div>
           <h2>联系好佳学长</h2>
@@ -151,6 +157,11 @@
     </section>
   </main>
 
-  <script src="./assets/main.js?v=13"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 好佳学长 (Haojia Studio). All rights reserved.</span>
+      <a href="mailto:596998764@qq.com">反馈邮箱：596998764@qq.com</a>
+    </div>
+  </footer>
 </body>
 </html>
