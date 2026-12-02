@@ -6,7 +6,7 @@
   <title>好佳学长的黑科技工具 — 微信小程序 | 好佳学长</title>
   <meta name="description" content="好佳学长的黑科技工具是一款轻量的本地小工具箱，常用小工具打开即用，编码、计算这类都在手机上完成，数据不上传。" />
   <link rel="icon" type="image/png" href="./icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=14" />
+  <link rel="stylesheet" href="../assets/style.css?v=20" />
   <style>
     .tool-hero {
       padding: 72px 0 56px;
@@ -94,6 +94,41 @@
       color: var(--muted);
       font-size: 14px;
     }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .gallery-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .gallery-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(52, 211, 153, 0.5);
+    }
+    .gallery-card img {
+      width: 100%;
+      aspect-ratio: 9 / 15;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+    .gallery-caption {
+      padding: 14px 16px;
+    }
+    .gallery-caption strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .gallery-caption span {
+      font-size: 13px;
+      color: var(--muted);
+    }
     @media (max-width: 768px) {
       .tool-wrap {
         grid-template-columns: 1fr;
@@ -112,8 +147,9 @@
         </span>
       </a>
       <nav class="nav-links">
+        <a href="#features">核心特点</a>
+        <a href="#gallery">实机截图</a>
         <a href="../index.html">返回官网</a>
-        <a href="../index.html#projects">产品列表</a>
       </nav>
     </div>
   </header>
@@ -139,7 +175,7 @@
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section id="features" class="section section-alt">
       <div class="container">
         <h2 class="section-title">核心特点</h2>
         <p class="section-sub">轻量、纯粹、本地计算，打开微信即可随手使用</p>
@@ -156,6 +192,43 @@
             <h3>🔒 本地处理 · 数据不上传</h3>
             <p>所有处理逻辑均在手机本地完成，不上传用户数据，使用更安心、响应更迅速。</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title">实机截图</h2>
+        <p class="section-sub">本地优先、无广告、覆盖编码、时间戳、颜色转换等常用工具</p>
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <img src="./screen-home.jpg?v=20" alt="工具盒子首页截图" />
+            <div class="gallery-caption">
+              <strong>工具聚合首页</strong>
+              <span>9 合 1 轻量工具箱，本地运算无需登录</span>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="./screen-codec.jpg?v=20" alt="暗号编码工具截图" />
+            <div class="gallery-caption">
+              <strong>暗号编码转换</strong>
+              <span>支持 Base64 / URL / Hex / Unicode / 摩斯编解码</span>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="./screen-timestamp.jpg?v=20" alt="时间戳转换工具截图" />
+            <div class="gallery-caption">
+              <strong>时间戳转换</strong>
+              <span>秒与毫秒自动识别，同步显示 ISO 与 UTC 时间</span>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="./screen-color.jpg?v=20" alt="颜色工具截图" />
+            <div class="gallery-caption">
+              <strong>颜色格式换算</strong>
+              <span>支持 HEX / RGB / HSL 实时调色与一键复制</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
