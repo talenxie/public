@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>好佳学长的黑科技工具 — 微信小程序 | 好佳学长</title>
-  <meta name="description" content="好佳学长的黑科技工具是一款轻量的本地小工具箱，常用小工具打开即用，编码、计算这类都在手机上完成，数据不上传。" />
+  <meta name="description" content="好佳学长的黑科技工具是一款轻量的本地图片与效率工具箱，支持证件照、证件防盗水印、A4 拼版、九宫格切图、长图拼接与隐私清理，所有处理均在本地完成，数据不上传。" />
   <link rel="icon" type="image/png" href="./icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=20" />
+  <link rel="stylesheet" href="../assets/style.css?v=21" />
   <style>
     .tool-hero {
       padding: 72px 0 56px;
@@ -112,9 +112,7 @@
     }
     .gallery-card img {
       width: 100%;
-      aspect-ratio: 9 / 15;
-      object-fit: cover;
-      object-position: top;
+      height: auto;
       display: block;
     }
     .gallery-caption {
@@ -160,15 +158,15 @@
         <div class="tool-info">
           <span class="pill tool-pill">微信小程序 · 即将上线</span>
           <div class="tool-brand">
-            <img src="./icon.png" alt="好佳学长的黑科技工具图标" class="tool-icon" />
+            <img src="./icon.png?v=21" alt="好佳学长的黑科技工具图标" class="tool-icon" />
             <h1>好佳学长的黑科技工具</h1>
           </div>
           <p>
-            一个轻量的本地小工具箱，常用小工具打开即用，编码、计算这类都在手机上完成，数据不上传。目前小程序正在上线准备中，敬请期待！
+            极简轻量效率工具集，集成了证件照换底色、证件防盗水印、A4 拼版、照片去隐私、截图打码、九宫格切图、长图拼接与图片格式转换等 9 大高频工具，全部在手机本地实时处理，数据不上传。
           </p>
         </div>
         <div class="qr-card">
-          <img src="./qrcode.jpg" alt="好佳学长的黑科技工具微信小程序码" />
+          <img src="./qrcode.jpg?v=21" alt="好佳学长的黑科技工具微信小程序码" />
           <strong>微信小程序码（即将上线）</strong>
           <span>微信扫一扫即可访问，当前暂未正式发布，上线后第一时间开放使用。</span>
         </div>
@@ -178,19 +176,19 @@
     <section id="features" class="section section-alt">
       <div class="container">
         <h2 class="section-title">核心特点</h2>
-        <p class="section-sub">轻量、纯粹、本地计算，打开微信即可随手使用</p>
+        <p class="section-sub">轻量、纯粹、本地处理，打开微信即可随手使用</p>
         <div class="feature-grid">
           <div class="feature-card">
-            <h3>⚡ 打开即用</h3>
-            <p>无需额外安装独立 App，依托微信小程序随时呼出，日常高频小工具一站集齐。</p>
+            <h3>🪪 证件照与防盗水印</h3>
+            <p>支持一寸/二寸等多尺寸证件照换底色、身份证/发票 A4 拼版，以及可调字号透明度的满屏防盗水印。</p>
           </div>
           <div class="feature-card">
-            <h3>🧮 编码与计算</h3>
-            <p>涵盖常用编码转换、数值计算等实用能力，操作顺手直观，提升日常效率。</p>
+            <h3>✂️ 切图拼图与打码去隐私</h3>
+            <p>支持朋友圈九宫格/三宫格切图、长图横竖拼接、马赛克/毛玻璃打码，并可一键清除照片定位与 EXIF 信息。</p>
           </div>
           <div class="feature-card">
             <h3>🔒 本地处理 · 数据不上传</h3>
-            <p>所有处理逻辑均在手机本地完成，不上传用户数据，使用更安心、响应更迅速。</p>
+            <p>所有图像处理与格式转换均在手机本地 Canvas 实时完成，不上传用户照片，使用更安心、响应更迅速。</p>
           </div>
         </div>
       </div>
@@ -199,34 +197,34 @@
     <section id="gallery" class="section">
       <div class="container">
         <h2 class="section-title">实机截图</h2>
-        <p class="section-sub">本地优先、无广告、覆盖编码、时间戳、颜色转换等常用工具</p>
+        <p class="section-sub">极简浅色界面，9 大实用图片与效率工具即点即用</p>
         <div class="gallery-grid">
           <article class="gallery-card">
-            <img src="./screen-home.jpg?v=20" alt="工具盒子首页截图" />
+            <img src="./screen-home.jpg?v=21" alt="黑科技工具首页截图" />
             <div class="gallery-caption">
-              <strong>工具聚合首页</strong>
-              <span>9 合 1 轻量工具箱，本地运算无需登录</span>
+              <strong>极简工具集首页</strong>
+              <span>9 大常用工具一目了然，支持长按拖动排序与收藏</span>
             </div>
           </article>
           <article class="gallery-card">
-            <img src="./screen-codec.jpg?v=20" alt="暗号编码工具截图" />
+            <img src="./screen-idphoto.jpg?v=21" alt="证件照尺寸选择截图" />
             <div class="gallery-caption">
-              <strong>暗号编码转换</strong>
-              <span>支持 Base64 / URL / Hex / Unicode / 摩斯编解码</span>
+              <strong>证件照制作</strong>
+              <span>涵盖一寸、二寸、小一寸等常用规格，支持换底色</span>
             </div>
           </article>
           <article class="gallery-card">
-            <img src="./screen-timestamp.jpg?v=20" alt="时间戳转换工具截图" />
+            <img src="./screen-watermark.jpg?v=21" alt="证件防盗水印截图" />
             <div class="gallery-caption">
-              <strong>时间戳转换</strong>
-              <span>秒与毫秒自动识别，同步显示 ISO 与 UTC 时间</span>
+              <strong>证件防盗水印</strong>
+              <span>本地实时渲染倾斜水印，颜色、字号与透明度自由调节</span>
             </div>
           </article>
           <article class="gallery-card">
-            <img src="./screen-color.jpg?v=20" alt="颜色工具截图" />
+            <img src="./screen-gridcrop.jpg?v=21" alt="九宫格切图工具截图" />
             <div class="gallery-caption">
-              <strong>颜色格式换算</strong>
-              <span>支持 HEX / RGB / HSL 实时调色与一键复制</span>
+              <strong>九宫格切图</strong>
+              <span>支持 3×3 九宫格、横三图、四宫格与竖三图一键切分</span>
             </div>
           </article>
         </div>
