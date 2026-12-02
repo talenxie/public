@@ -661,11 +661,18 @@ a.mini-slide:hover .mini-slide-thumb img {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 20px;
+  padding: 16px 20px 20px;
   display: flex;
   flex-direction: column;
   gap: 14px;
   transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.wechat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .wechat-card:hover {
