@@ -9,6 +9,7 @@
   </p>
   <p>
     🎮 <a href="https://talenxie.github.io/public/loveStory/index.html">《总裁恋爱日常》宣传页</a><br />
+    🎮 <a href="https://talenxie.github.io/public/tank/index.html">《坦克联机大战》宣传页</a><br />
     💬 <a href="https://talenxie.github.io/public/heikeji-tools/index.html">《好佳学长的黑科技工具》宣传页</a>
   </p>
 </div>
@@ -21,7 +22,7 @@
 
 | 模块 | 状态 | 简介 |
 | --- | --- | --- |
-| 🎮 **小游戏** | 即将上线 | 聚焦剧情互动与轻量趣味体验；代表作 [**《总裁恋爱日常》**](https://talenxie.github.io/public/loveStory/index.html)（三消闯关 + 20 幕有声剧情多结局） |
+| 🎮 **小游戏** | 即将上线 | 聚焦剧情互动与轻量趣味体验；代表作 [**《总裁恋爱日常》**](https://talenxie.github.io/public/loveStory/index.html)（三消闯关 + 20 幕有声剧情多结局）、[**《坦克联机大战》**](https://talenxie.github.io/public/tank/index.html)（经典街机坦克对战 + 70 关地图双人联机协同） |
 | 💬 **微信小程序 & 公众号** | 即将上线 | 依托微信生态的即点即用轻量服务；代表作 [**《好佳学长的黑科技工具》**](https://talenxie.github.io/public/heikeji-tools/index.html)（轻量本地工具箱，编码计算不上传数据） |
 
 ## 目录结构
@@ -39,10 +40,16 @@
 │   ├── index.html                 # 小程序介绍页
 │   ├── icon.png                   # 小程序图标
 │   └── qrcode.jpg                 # 微信小程序码
-└── loveStory/                     # 《总裁恋爱日常》作品目录
-    ├── index.html                 # 作品宣传页（宣传图、核心玩法介绍）
+├── loveStory/                     # 《总裁恋爱日常》作品目录
+│   ├── index.html                 # 作品宣传页（宣传图、核心玩法介绍）
+│   ├── promo.jpg                  # 作品宣传图
+│   └── privacy-policy.html        # 《总裁恋爱日常》隐私政策页
+└── tank/                          # 《坦克联机大战》作品目录
+    ├── index.html                 # 作品宣传页（宣传图、核心玩法、实机截图）
     ├── promo.jpg                  # 作品宣传图
-    └── privacy-policy.html        # 《总裁恋爱日常》隐私政策页
+    ├── battle-solo.png            # 单人闯关实机截图
+    ├── room-lobby.png             # 双人联机房间大厅截图
+    └── battle-coop.png            # 双人联机协同信号截图
 ```
 
 ## 新增作品与维护规范
