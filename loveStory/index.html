@@ -58,6 +58,39 @@
       color: var(--muted);
       font-size: 14px;
     }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .gallery-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .gallery-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(233, 78, 119, 0.45);
+    }
+    .gallery-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .gallery-caption {
+      padding: 14px 16px;
+    }
+    .gallery-caption strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .gallery-caption span {
+      font-size: 13px;
+      color: var(--muted);
+    }
     .platform-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -217,6 +250,7 @@
       </a>
       <nav class="nav-links">
         <a href="#features">核心玩法</a>
+        <a href="#gallery">实机截图</a>
         <a href="#platforms">平台入口</a>
         <a href="./privacy-policy.html">隐私政策</a>
         <a href="../index.html">返回官网</a>
@@ -265,7 +299,37 @@
       </div>
     </section>
 
-    <section id="platforms" class="section">
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title">实机截图</h2>
+        <p class="section-sub">三消闯关棋盘、沉浸式剧情演出与多结局成就图鉴</p>
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <img src="./screen-match.jpg?v=19" alt="三消闯关实机画面" />
+            <div class="gallery-caption">
+              <strong>三消闯关实机</strong>
+              <span>收集同色礼物积累好感度与金币，支持撤回、洗牌、清出道具</span>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="./screen-story.jpg?v=19" alt="沉浸式剧情演出画面" />
+            <div class="gallery-caption">
+              <strong>20 幕剧情演出</strong>
+              <span>都市职场心动瞬间，搭配角色配音与氛围分镜演绎</span>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="./screen-endings.jpg?v=19" alt="多结局成就图鉴画面" />
+            <div class="gallery-caption">
+              <strong>多结局成就图鉴</strong>
+              <span>通过礼物养成与好感抉择，解锁全部 3 种不同结局</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="platforms" class="section section-alt">
       <div class="container">
         <h2 class="section-title">平台入口 · 即将上线</h2>
         <p class="section-sub">TapTap 详情页已公开，微信小游戏筹备中，欢迎提前关注</p>
