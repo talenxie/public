@@ -66,9 +66,17 @@
   }
   footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
   @media (max-width: 640px) {
-    main { padding: 28px 20px 36px; }
-    h1 { font-size: 22px; }
-    .kv { font-size: 13px; display: block; overflow-x: auto; white-space: nowrap; }
+    body { padding: 20px 12px 48px; font-size: 14px; }
+    main { padding: 24px 16px 32px; border-radius: 10px; }
+    h1 { font-size: 21px; margin-bottom: 14px; }
+    h2 { font-size: 16px; margin: 28px 0 10px; }
+    .meta { font-size: 13px; margin-bottom: 24px; }
+    .lead, .contact { padding: 14px 16px; }
+    /* 固定列宽 + 自动换行，避免整表横向滚动才能阅读 */
+    .kv { font-size: 12px; table-layout: fixed; }
+    .kv th, .kv td { padding: 8px 10px; white-space: normal; word-break: break-word; }
+    .note { font-size: 12px; }
+    footer { margin-top: 20px; }
   }
   @media print {
     body { background: #fff; padding: 0; }

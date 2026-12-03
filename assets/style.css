@@ -653,7 +653,7 @@ a.mini-slide:hover .mini-slide-thumb img {
 /* WeChat Mini Program & Official Account Grid (compact, up to 4 items) */
 .wechat-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 18px;
 }
 
@@ -738,6 +738,12 @@ a.mini-slide:hover .mini-slide-thumb img {
   color: #38bdf8;
   background: rgba(56, 189, 248, 0.14);
   border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.wechat-badge.is-official {
+  color: #c4b5fd;
+  background: rgba(167, 139, 250, 0.14);
+  border: 1px solid rgba(167, 139, 250, 0.32);
 }
 
 .wechat-desc {
@@ -862,27 +868,138 @@ a.mini-slide:hover .mini-slide-thumb img {
   color: var(--text);
 }
 
+/* ============ 响应式适配：平板 / 手机 ============ */
+section[id] {
+  scroll-margin-top: 100px;
+}
+
 @media (max-width: 860px) {
   .category-grid {
     grid-template-columns: 1fr;
   }
 }
 
-@media (max-width: 640px) {
+/* 窄屏导航不再隐藏，改为顶部两行布局 + 横向可滚动导航条 */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+  .header-inner {
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 10px;
+  }
+  .brand {
+    padding-bottom: 8px;
+  }
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+  }
+  .brand-text strong {
+    font-size: 15px;
+  }
   .nav-links {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    white-space: nowrap;
+    padding: 10px 0;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+  }
+  .nav-links::-webkit-scrollbar {
     display: none;
   }
   .hero {
-    padding: 60px 0 44px;
+    padding: 48px 0 40px !important;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .hero-desc {
+    font-size: 15px;
+  }
+  .section {
+    padding: 48px 0;
+  }
+  .section-title {
+    font-size: 22px;
+  }
+  .section-sub {
+    margin-bottom: 24px;
+    font-size: 14px;
+  }
+  /* 固定最小宽度会在窄屏溢出，统一改为单列 */
+  .game-grid,
+  .wechat-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .contact-box {
+    padding: 24px 20px;
+  }
+  .contact-box h2 {
+    font-size: 20px;
   }
 }
 
 @media (max-width: 480px) {
+  .hero {
+    padding: 40px 0 32px !important;
+  }
+  .hero h1 {
+    font-size: 26px;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+  .section {
+    padding: 40px 0;
+  }
+  .section-head {
+    gap: 10px;
+  }
+  .section-badge {
+    font-size: 11px;
+  }
+  .game-body {
+    padding: 16px;
+  }
+  .game-title-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .wechat-card {
+    padding: 16px;
+  }
   .wechat-qr-showcase {
     flex-direction: column;
     text-align: center;
+    gap: 12px;
   }
   .wechat-qr-caption {
     align-items: center;
+  }
+  .wechat-qr-frame {
+    width: 120px;
+    height: 120px;
+  }
+  .contact-box {
+    padding: 20px 16px;
+  }
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
   }
 }

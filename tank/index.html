@@ -6,7 +6,7 @@
   <title>坦克联机大战 — 作品宣传页 | 好佳学长</title>
   <meta name="description" content="《坦克联机大战》是一款融合经典街机坦克对战与双人协同联机玩法的休闲动作小游戏，70 关精选地图、6 种经典道具、支持快捷战术信号。" />
   <link rel="icon" type="image/png" href="../assets/logo.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=18" />
+  <link rel="stylesheet" href="../assets/style.css?v=24" />
   <style>
     .promo-hero {
       padding: 72px 0 56px;
@@ -124,8 +124,43 @@
       border-radius: 999px;
     }
     @media (max-width: 768px) {
+      .promo-hero {
+        padding: 48px 0 40px;
+      }
       .promo-wrap {
         grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .promo-info h1 {
+        font-size: 28px;
+      }
+      .promo-info p {
+        font-size: 15px;
+        margin-bottom: 20px;
+      }
+      /* gallery 固定 280px 会在窄屏溢出，统一改为单列 */
+      .feature-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .feature-card {
+        padding: 20px;
+      }
+      .status-banner {
+        padding: 20px;
+      }
+    }
+    @media (max-width: 480px) {
+      .promo-hero {
+        padding: 40px 0 32px;
+      }
+      .promo-info h1 {
+        font-size: 25px;
+      }
+      .feature-card,
+      .status-banner {
+        padding: 18px;
       }
     }
   </style>

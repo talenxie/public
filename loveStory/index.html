@@ -6,7 +6,7 @@
   <title>总裁恋爱日常 — 作品宣传页 | 好佳学长</title>
   <meta name="description" content="《总裁恋爱日常》是一款融合三消闯关与都市职场恋爱的互动休闲游戏，20 幕有声剧情多结局。" />
   <link rel="icon" type="image/png" href="../assets/logo.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=19" />
+  <link rel="stylesheet" href="../assets/style.css?v=24" />
   <style>
     .promo-hero {
       padding: 72px 0 56px;
@@ -227,13 +227,53 @@
       line-height: 1.55;
     }
     @media (max-width: 768px) {
+      .promo-hero {
+        padding: 48px 0 40px;
+      }
       .promo-wrap,
       .platform-grid {
         grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .promo-info h1 {
+        font-size: 28px;
+      }
+      .promo-info p {
+        font-size: 15px;
+        margin-bottom: 20px;
+      }
+      /* 固定 minmax 在窄屏会溢出，统一改为单列 */
+      .feature-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .feature-card,
+      .platform-card {
+        padding: 20px;
+      }
+      .platform-title h3 {
+        font-size: 17px;
       }
       .wechat-qr-wrap {
         flex-direction: column;
         text-align: center;
+      }
+    }
+    @media (max-width: 480px) {
+      .promo-hero {
+        padding: 40px 0 32px;
+      }
+      .promo-info h1 {
+        font-size: 25px;
+      }
+      .wechat-qr-img {
+        width: 88px;
+        height: 88px;
+      }
+      .feature-card,
+      .platform-card {
+        padding: 18px;
       }
     }
   </style>

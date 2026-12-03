@@ -6,7 +6,7 @@
   <title>好佳学长的黑科技工具 — 微信小程序 | 好佳学长</title>
   <meta name="description" content="好佳学长的黑科技工具是一款轻量图片与效率工具箱，支持证件照、证件防盗水印、A4 拼版、九宫格切图、长图拼接与隐私清理；多数功能本地处理，证件照人像切割会上传照片至云端 AI。" />
   <link rel="icon" type="image/png" href="./icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=22" />
+  <link rel="stylesheet" href="../assets/style.css?v=24" />
   <style>
     .tool-hero {
       padding: 72px 0 56px;
@@ -128,8 +128,52 @@
       color: var(--muted);
     }
     @media (max-width: 768px) {
+      .tool-hero {
+        padding: 48px 0 40px;
+      }
       .tool-wrap {
         grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .tool-info h1 {
+        font-size: 27px;
+      }
+      .tool-info p {
+        font-size: 15px;
+        margin-bottom: 20px;
+      }
+      /* 固定 minmax 在窄屏会溢出，统一改为单列 */
+      .feature-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .feature-card {
+        padding: 20px;
+      }
+      .qr-card {
+        padding: 24px 20px;
+      }
+    }
+    @media (max-width: 480px) {
+      .tool-hero {
+        padding: 40px 0 32px;
+      }
+      .tool-info h1 {
+        font-size: 24px;
+      }
+      .tool-brand {
+        gap: 12px;
+      }
+      .tool-icon {
+        width: 54px;
+        height: 54px;
+      }
+      .feature-card {
+        padding: 18px;
+      }
+      .qr-card img {
+        width: 180px;
       }
     }
   </style>
