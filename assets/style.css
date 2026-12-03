@@ -734,6 +734,12 @@ a.mini-slide:hover .mini-slide-thumb img {
   border: 1px solid rgba(233, 78, 119, 0.3);
 }
 
+.wechat-badge.is-live {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
 .wechat-desc {
   color: var(--muted);
   font-size: 13px;
