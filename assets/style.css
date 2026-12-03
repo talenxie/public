@@ -815,6 +815,12 @@ a.mini-slide:hover .mini-slide-thumb img {
   white-space: nowrap;
 }
 
+.wechat-foot-note {
+  align-self: flex-end;
+  font-size: 12px;
+  color: var(--muted);
+}
+
 /* Contact */
 .contact-box {
   background: var(--card);
