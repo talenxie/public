@@ -23,7 +23,7 @@
 | 模块 | 状态 | 简介 |
 | --- | --- | --- |
 | 🎮 **小游戏** | 即将上线 | 聚焦剧情互动与轻量趣味体验；代表作 [**《总裁恋爱日常》**](https://talenxie.github.io/public/loveStory/index.html)（三消闯关 + 20 幕有声剧情多结局）、[**《坦克联机大战》**](https://talenxie.github.io/public/tank/index.html)（经典街机坦克对战 + 70 关地图双人联机协同） |
-| 💬 **微信小程序 & 公众号** | 已上线 | 依托微信生态的即点即用轻量服务；代表作 [**《好佳学长的黑科技工具》**](https://talenxie.github.io/public/heikeji-tools/index.html)（极简本地图片与效率工具箱，证件照、水印、拼版、切图均在本地完成） |
+| 💬 **微信小程序 & 公众号** | 已上线 | 依托微信生态的即点即用轻量服务；代表作 [**《好佳学长的黑科技工具》**](https://talenxie.github.io/public/heikeji-tools/index.html)（极简图片与效率工具箱，水印、拼版、切图等多数功能本地完成，证件照人像切割使用云端 AI） |
 
 ## 目录结构
 
