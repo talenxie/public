@@ -127,6 +127,81 @@
       font-size: 13px;
       color: var(--muted);
     }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .tool-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .tool-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(52, 211, 153, 0.5);
+    }
+    .tool-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .tool-card-glyph {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: #7dd3fc;
+      flex-shrink: 0;
+    }
+    .tool-card h3 {
+      font-size: 16px;
+      margin: 0 0 2px;
+    }
+    .tool-card-en {
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 1px;
+    }
+    .tool-card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+      margin: 0;
+      flex: 1;
+    }
+    .tool-tag {
+      align-self: flex-start;
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .tag-local {
+      background: rgba(52, 211, 153, 0.12);
+      color: #4ade80;
+      border: 1px solid rgba(52, 211, 153, 0.28);
+    }
+    .tag-cloud {
+      background: rgba(56, 189, 248, 0.12);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+    .tag-soon {
+      background: rgba(251, 191, 36, 0.12);
+      color: #fcd34d;
+      border: 1px solid rgba(251, 191, 36, 0.28);
+    }
     @media (max-width: 768px) {
       .tool-hero {
         padding: 48px 0 40px;
@@ -144,7 +219,8 @@
       }
       /* 固定 minmax 在窄屏会溢出，统一改为单列 */
       .feature-grid,
-      .gallery-grid {
+      .gallery-grid,
+      .tools-grid {
         grid-template-columns: 1fr;
         gap: 16px;
       }
@@ -190,6 +266,7 @@
       </a>
       <nav class="nav-links">
         <a href="#features">核心特点</a>
+        <a href="#tools">全部工具</a>
         <a href="#gallery">实机截图</a>
         <a href="../index.html">返回官网</a>
       </nav>
@@ -234,6 +311,136 @@
             <h3>🔒 多数功能在设备本地处理</h3>
             <p>水印、拼版、切图、打码与格式转换等多数功能在设备本地完成；少数功能需要联网处理，数据仅用于本次任务，不长期保留，不用于其他用途，也不转交其他方。</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="section">
+      <div class="container">
+        <h2 class="section-title">全部工具</h2>
+        <p class="section-sub">逐款说明每个工具的用途，随手打开即可使用</p>
+        <div class="tools-grid">
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">ID</span>
+              <div>
+                <h3>证件照</h3>
+                <span class="tool-card-en">ID PHOTO</span>
+              </div>
+            </div>
+            <p>常用寸照尺寸齐全，一键换底色，还能生成 6 寸排版照。换底色需联网处理，照片仅用于本次任务，不长期保留。</p>
+            <span class="tool-tag tag-cloud">换底色需联网处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">WM</span>
+              <div>
+                <h3>证件水印</h3>
+                <span class="tool-card-en">WATERMARK</span>
+              </div>
+            </div>
+            <p>给身份证、营业执照等证件图加满屏倾斜水印，颜色、字号、透明度、疏密与角度都可调，本机实时渲染。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">A4</span>
+              <div>
+                <h3>A4 拼版</h3>
+                <span class="tool-card-en">A4 PRINT</span>
+              </div>
+            </div>
+            <p>身份证正反面、发票证件按 2 合 1 / 4 合 1 排版，可带参考线保存，直接打印。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">SCAN</span>
+              <div>
+                <h3>证件扫描</h3>
+                <span class="tool-card-en">ID SCAN</span>
+              </div>
+            </div>
+            <p>拍证件自动找边、摆正、裁掉多余画面，可手动微调四角，导出图片或可在微信里转发的 PDF。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">EXIF</span>
+              <div>
+                <h3>照片去隐私</h3>
+                <span class="tool-card-en">EXIF CLEAN</span>
+              </div>
+            </div>
+            <p>检测照片里藏着的 GPS 坐标、设备型号、拍摄时间与曝光参数，一键抹除并保存副本。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">MSK</span>
+              <div>
+                <h3>截图打码</h3>
+                <span class="tool-card-en">MOSAIC</span>
+              </div>
+            </div>
+            <p>给聊天、账单、快递截图打码，矩形整齐框选，马赛克、毛玻璃与贴纸都支持，还能随时撤销重来。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">3×3</span>
+              <div>
+                <h3>九宫格切图</h3>
+                <span class="tool-card-en">GRID CROP</span>
+              </div>
+            </div>
+            <p>朋友圈配图一键切成九宫格 / 横三图 / 四宫格 / 竖三图，按序保存，直接发圈。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">PRO</span>
+              <div>
+                <h3>图片转换</h3>
+                <span class="tool-card-en">IMAGE PRO</span>
+              </div>
+            </div>
+            <p>转换图片格式，修改宽高像素与 DPI，按 KB 压缩到目标大小。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">CAT</span>
+              <div>
+                <h3>长图拼接</h3>
+                <span class="tool-card-en">STITCH</span>
+              </div>
+            </div>
+            <p>选 2～12 张图竖拼或横拼，长截图自动去重，支持台词模式，还能裁剪、旋转、排序。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">PDF</span>
+              <div>
+                <h3>文档互转</h3>
+                <span class="tool-card-en">DOC ⇄ PDF</span>
+              </div>
+            </div>
+            <p>Word 与 PDF 互相转换。目前暂未开放，待转换服务部署验证后再上线。</p>
+            <span class="tool-tag tag-soon">暂未开放</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card-head">
+              <span class="tool-card-glyph">PICK</span>
+              <div>
+                <h3>数字抽取</h3>
+                <span class="tool-card-en">NUMBER PICK</span>
+              </div>
+            </div>
+            <p>自定义起止范围与位数的数字抽取，支持多组规则、常用方案与历史记录。</p>
+            <span class="tool-tag tag-local">本机处理</span>
+          </article>
         </div>
       </div>
     </section>
