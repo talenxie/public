@@ -9,8 +9,12 @@
   <link rel="stylesheet" href="../assets/style.css?v=25" />
   <style>
     .tool-hero {
+      position: relative;
       padding: 72px 0 56px;
-      background: radial-gradient(circle at top center, rgba(56, 189, 248, 0.16), transparent 60%);
+      background:
+        radial-gradient(ellipse 60% 80% at 12% 0%, rgba(56, 189, 248, 0.14), transparent 70%),
+        radial-gradient(ellipse 50% 70% at 92% 8%, rgba(52, 211, 153, 0.10), transparent 70%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
     }
     .tool-wrap {
       display: grid;
@@ -47,12 +51,13 @@
       border: 1px solid rgba(52, 211, 153, 0.3);
     }
     .qr-card {
-      background: var(--card);
+      position: relative;
+      background: linear-gradient(160deg, rgba(56, 189, 248, 0.08), transparent 42%), var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
       padding: 28px 24px;
       text-align: center;
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(56, 189, 248, 0.08);
     }
     .qr-card img {
       width: 210px;
@@ -110,10 +115,14 @@
       transform: translateY(-2px);
       border-color: rgba(52, 211, 153, 0.5);
     }
+    /* 统一截图展示比例，顶部对齐裁切，避免高低参差 */
     .gallery-card img {
       width: 100%;
-      height: auto;
+      aspect-ratio: 4 / 7;
+      object-fit: cover;
+      object-position: top center;
       display: block;
+      background: var(--bg-alt);
     }
     .gallery-caption {
       padding: 14px 16px;
@@ -133,74 +142,107 @@
       gap: 18px;
     }
     .tool-card {
-      background: var(--card);
+      position: relative;
+      background: linear-gradient(158deg, rgba(255, 255, 255, 0.035), transparent 45%), var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 22px;
       display: flex;
       flex-direction: column;
       gap: 12px;
-      transition: transform 0.2s, border-color 0.2s;
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    /* 卡片顶部一道渐变高光，随类型着色 */
+    .tool-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--tint), transparent 75%);
+      opacity: 0.85;
     }
     .tool-card:hover {
-      transform: translateY(-2px);
-      border-color: rgba(52, 211, 153, 0.5);
+      transform: translateY(-4px);
+      border-color: var(--tint);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--tint-soft);
     }
     .tool-card-head {
       display: flex;
       align-items: center;
       gap: 12px;
     }
+    /* 每个工具按自身色调着色，增强辨识度 */
+    .tone-cyan { --tint: #22d3ee; --tint-soft: rgba(34, 211, 238, 0.16); --tint-bg: rgba(34, 211, 238, 0.12); }
+    .tone-blue { --tint: #60a5fa; --tint-soft: rgba(96, 165, 250, 0.16); --tint-bg: rgba(96, 165, 250, 0.12); }
+    .tone-amber { --tint: #fbbf24; --tint-soft: rgba(251, 191, 36, 0.16); --tint-bg: rgba(251, 191, 36, 0.12); }
+    .tone-rose { --tint: #fb7185; --tint-soft: rgba(251, 113, 133, 0.16); --tint-bg: rgba(251, 113, 133, 0.12); }
+    .tone-violet { --tint: #a78bfa; --tint-soft: rgba(167, 139, 250, 0.16); --tint-bg: rgba(167, 139, 250, 0.12); }
+    .tone-lime { --tint: #a3e635; --tint-soft: rgba(163, 230, 53, 0.16); --tint-bg: rgba(163, 230, 53, 0.12); }
+    .tone-teal { --tint: #2dd4bf; --tint-soft: rgba(45, 212, 191, 0.16); --tint-bg: rgba(45, 212, 191, 0.12); }
     .tool-card-glyph {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
       display: grid;
       place-items: center;
       font-size: 13px;
       font-weight: 700;
       letter-spacing: 0.5px;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      color: #7dd3fc;
+      background: var(--tint-bg, rgba(56, 189, 248, 0.12));
+      border: 1px solid var(--tint-soft, rgba(56, 189, 248, 0.3));
+      color: var(--tint, #7dd3fc);
       flex-shrink: 0;
     }
     .tool-card h3 {
       font-size: 16px;
       margin: 0 0 2px;
+      letter-spacing: 0.2px;
     }
     .tool-card-en {
-      font-size: 11px;
+      font-size: 10px;
       color: var(--muted);
-      letter-spacing: 1px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
     }
     .tool-card p {
       color: var(--muted);
       font-size: 14px;
-      line-height: 1.65;
+      line-height: 1.7;
       margin: 0;
       flex: 1;
     }
     .tool-tag {
       align-self: flex-start;
-      font-size: 12px;
-      padding: 3px 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      padding: 4px 11px;
       border-radius: 999px;
+      letter-spacing: 0.2px;
+    }
+    .tool-tag::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
     }
     .tag-local {
-      background: rgba(52, 211, 153, 0.12);
+      background: rgba(52, 211, 153, 0.1);
       color: #4ade80;
-      border: 1px solid rgba(52, 211, 153, 0.28);
+      border: 1px solid rgba(52, 211, 153, 0.26);
     }
     .tag-cloud {
-      background: rgba(56, 189, 248, 0.12);
+      background: rgba(56, 189, 248, 0.1);
       color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, 0.28);
+      border: 1px solid rgba(56, 189, 248, 0.26);
     }
     .tag-soon {
-      background: rgba(251, 191, 36, 0.12);
+      background: rgba(251, 191, 36, 0.1);
       color: #fcd34d;
-      border: 1px solid rgba(251, 191, 36, 0.28);
+      border: 1px solid rgba(251, 191, 36, 0.26);
     }
     @media (max-width: 768px) {
       .tool-hero {
@@ -226,6 +268,11 @@
       }
       .feature-card {
         padding: 20px;
+      }
+      /* 单列时不存在对齐问题，展示完整长截图 */
+      .gallery-card img {
+        aspect-ratio: auto;
+        object-fit: contain;
       }
       .qr-card {
         padding: 24px 20px;
@@ -320,7 +367,7 @@
         <h2 class="section-title">全部工具</h2>
         <p class="section-sub">逐款说明每个工具的用途，随手打开即可使用</p>
         <div class="tools-grid">
-          <article class="tool-card">
+          <article class="tool-card tone-cyan">
             <div class="tool-card-head">
               <span class="tool-card-glyph">ID</span>
               <div>
@@ -331,7 +378,7 @@
             <p>常用寸照尺寸齐全，一键换底色，还能生成 6 寸排版照。换底色需联网处理，照片仅用于本次任务，不长期保留。</p>
             <span class="tool-tag tag-cloud">换底色需联网处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-blue">
             <div class="tool-card-head">
               <span class="tool-card-glyph">WM</span>
               <div>
@@ -342,7 +389,7 @@
             <p>给身份证、营业执照等证件图加满屏倾斜水印，颜色、字号、透明度、疏密与角度都可调，本机实时渲染。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-amber">
             <div class="tool-card-head">
               <span class="tool-card-glyph">A4</span>
               <div>
@@ -353,7 +400,7 @@
             <p>身份证正反面、发票证件按 2 合 1 / 4 合 1 排版，可带参考线保存，直接打印。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-amber">
             <div class="tool-card-head">
               <span class="tool-card-glyph">SCAN</span>
               <div>
@@ -364,7 +411,7 @@
             <p>拍证件自动找边、摆正、裁掉多余画面，可手动微调四角，导出图片或可在微信里转发的 PDF。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-rose">
             <div class="tool-card-head">
               <span class="tool-card-glyph">EXIF</span>
               <div>
@@ -375,7 +422,7 @@
             <p>检测照片里藏着的 GPS 坐标、设备型号、拍摄时间与曝光参数，一键抹除并保存副本。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-violet">
             <div class="tool-card-head">
               <span class="tool-card-glyph">MSK</span>
               <div>
@@ -386,7 +433,7 @@
             <p>给聊天、账单、快递截图打码，矩形整齐框选，马赛克、毛玻璃与贴纸都支持，还能随时撤销重来。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-lime">
             <div class="tool-card-head">
               <span class="tool-card-glyph">3×3</span>
               <div>
@@ -397,7 +444,7 @@
             <p>朋友圈配图一键切成九宫格 / 横三图 / 四宫格 / 竖三图，按序保存，直接发圈。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-cyan">
             <div class="tool-card-head">
               <span class="tool-card-glyph">PRO</span>
               <div>
@@ -408,7 +455,7 @@
             <p>转换图片格式，修改宽高像素与 DPI，按 KB 压缩到目标大小。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-blue">
             <div class="tool-card-head">
               <span class="tool-card-glyph">CAT</span>
               <div>
@@ -419,7 +466,7 @@
             <p>选 2～12 张图竖拼或横拼，长截图自动去重，支持台词模式，还能裁剪、旋转、排序。</p>
             <span class="tool-tag tag-local">本机处理</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-teal">
             <div class="tool-card-head">
               <span class="tool-card-glyph">PDF</span>
               <div>
@@ -430,7 +477,7 @@
             <p>Word 与 PDF 互相转换。目前暂未开放，待转换服务部署验证后再上线。</p>
             <span class="tool-tag tag-soon">暂未开放</span>
           </article>
-          <article class="tool-card">
+          <article class="tool-card tone-teal">
             <div class="tool-card-head">
               <span class="tool-card-glyph">PICK</span>
               <div>
