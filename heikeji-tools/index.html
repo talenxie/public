@@ -167,6 +167,21 @@
       border-color: var(--tint);
       box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--tint-soft);
     }
+    /* 工具卡片内嵌截图：统一高度，顶部对齐，浅色底衬住短图 */
+    .tool-card-shot {
+      margin: -22px -22px 4px;
+      height: 168px;
+      background: #eef1f6;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .tool-card-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
     .tool-card-head {
       display: flex;
       align-items: center;
@@ -368,6 +383,7 @@
         <p class="section-sub">逐款说明每个工具的用途，随手打开即可使用</p>
         <div class="tools-grid">
           <article class="tool-card tone-cyan">
+            <div class="tool-card-shot"><img src="./screen-idphoto.jpg?v=27" alt="证件照工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">ID</span>
               <div>
@@ -379,6 +395,7 @@
             <span class="tool-tag tag-cloud">换底色需联网处理</span>
           </article>
           <article class="tool-card tone-blue">
+            <div class="tool-card-shot"><img src="./screen-watermark.jpg?v=27" alt="证件水印工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">WM</span>
               <div>
@@ -390,6 +407,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-amber">
+            <div class="tool-card-shot"><img src="./screen-a4print.jpg?v=27" alt="A4 拼版工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">A4</span>
               <div>
@@ -401,6 +419,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-amber">
+            <div class="tool-card-shot"><img src="./screen-idscan.jpg?v=27" alt="证件扫描工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">SCAN</span>
               <div>
@@ -412,6 +431,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-rose">
+            <div class="tool-card-shot"><img src="./screen-exif.jpg?v=27" alt="照片去隐私工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">EXIF</span>
               <div>
@@ -423,6 +443,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-violet">
+            <div class="tool-card-shot"><img src="./screen-mosaic.jpg?v=27" alt="截图打码工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">MSK</span>
               <div>
@@ -434,6 +455,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-lime">
+            <div class="tool-card-shot"><img src="./screen-gridcrop.jpg?v=27" alt="九宫格切图工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">3×3</span>
               <div>
@@ -445,6 +467,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-cyan">
+            <div class="tool-card-shot"><img src="./screen-imagepro.jpg?v=27" alt="图片转换工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">PRO</span>
               <div>
@@ -456,6 +479,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-blue">
+            <div class="tool-card-shot"><img src="./screen-stitch.jpg?v=27" alt="长图拼接工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">CAT</span>
               <div>
@@ -467,6 +491,7 @@
             <span class="tool-tag tag-local">本机处理</span>
           </article>
           <article class="tool-card tone-teal">
+            <div class="tool-card-shot"><img src="./screen-word2pdf.jpg?v=27" alt="文档互转工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">PDF</span>
               <div>
@@ -478,6 +503,7 @@
             <span class="tool-tag tag-soon">暂未开放</span>
           </article>
           <article class="tool-card tone-teal">
+            <div class="tool-card-shot"><img src="./screen-randompick.jpg?v=27" alt="数字抽取工具截图" loading="lazy" /></div>
             <div class="tool-card-head">
               <span class="tool-card-glyph">PICK</span>
               <div>
